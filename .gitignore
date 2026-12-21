@@ -1,0 +1,23 @@
+# Dependencies / build artifacts
+node_modules/
+node_modules_sdk57_backup_*/
+.expo/
+dist/
+.expo-shared/
+
+# Local tooling and upgrade backups
+.claude/
+.qodo/
+.serena/
+package-lock.sdk*_backup_*.json
+
+# Secrets — never commit the real API key
+.env
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
